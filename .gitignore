@@ -1,0 +1,9 @@
+# export WhatsApp asli — jangan pernah di-commit (isi obrolan + nomor kontak)
+raw/
+
+# hasil turunan, di-generate ulang oleh tools/analyze.js
+data.json
+
+node_modules/
+.DS_Store
+Thumbs.db
